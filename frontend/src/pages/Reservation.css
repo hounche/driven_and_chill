@@ -1,0 +1,263 @@
+/* -----------------------------------------------------
+   GLOBAL CONTAINER
+----------------------------------------------------- */
+.reservation-container {
+  max-width: 700px;
+  margin: 40px auto;
+  padding: 20px;
+}
+
+/* -----------------------------------------------------
+   HEADER
+----------------------------------------------------- */
+.reservation-header {
+  text-align: center;
+  margin-bottom: 25px;
+}
+.reservation-logo {
+  width: 70px;
+  margin-bottom: 10px;
+}
+.reservation-subtitle {
+  opacity: 0.75;
+}
+
+/* -----------------------------------------------------
+   CARD WRAPPER
+----------------------------------------------------- */
+.reservation-card {
+  padding: 25px !important;
+}
+
+/* Title */
+.reservation-title {
+  font-size: 1.3rem;
+  margin-bottom: 15px;
+}
+
+/* -----------------------------------------------------
+   INPUTS
+----------------------------------------------------- */
+.input-field {
+  width: 100%;
+  padding: 12px !important;
+  margin-top: 6px;
+  background: rgba(255,255,255,0.06) !important;
+  border-radius: 10px !important;
+  font-size: 1rem;
+}
+
+/* -----------------------------------------------------
+   FORM LAYOUT
+----------------------------------------------------- */
+
+/* Ligne DATE + CRÉNEAU */
+.form-row {
+  display: flex;
+  gap: 15px;
+  margin-bottom: 20px;
+}
+
+.form-row > * {
+  flex: 1;
+}
+
+.reservation-card label {
+  font-weight: 600;
+  margin-bottom: 6px;
+  display: block;
+}
+
+/* Espacement global entre modules */
+.reservation-card > * {
+  margin-bottom: 18px;
+}
+
+/* -----------------------------------------------------
+   RULES SECTION
+----------------------------------------------------- */
+.rules-box {
+  padding: 20px !important;
+}
+
+.rules-box h3 {
+  font-size: 1.2rem;
+  margin-bottom: 10px;
+}
+
+.rules-box ul {
+  margin-top: 10px;
+  margin-left: 12px;
+  opacity: 0.85;
+  line-height: 1.55;
+}
+
+/* -----------------------------------------------------
+   PRICE BOX
+----------------------------------------------------- */
+.price-box {
+  margin-top: 25px;
+  background: #065f46;
+  color: white;
+  padding: 16px;
+  border-radius: 12px;
+}
+.price-box h3 {
+  font-size: 1.2rem;
+  font-weight: bold;
+}
+
+/* -----------------------------------------------------
+   BOTTOM BUTTONS
+----------------------------------------------------- */
+.buttons-row {
+  display: flex;
+  gap: 12px;
+  margin-top: 25px;
+}
+
+.buttons-row button {
+  flex: 1;
+  padding: 12px 0 !important;
+  border-radius: 12px !important;
+  font-size: 1rem !important;
+}
+
+/* Bouton retour */
+.btn-return {
+  background: rgba(255,255,255,0.12);
+  border: 1px solid rgba(255,255,255,0.2);
+  color: #ddd;
+  transition: 0.2s;
+}
+.btn-return:hover {
+  background: rgba(255,255,255,0.2);
+}
+
+/* Bouton Stripe */
+.btn-danger {
+  background: linear-gradient(135deg, #ef4444, #dc2626);
+}
+
+/* -----------------------------------------------------
+   CALENDRIER — POPUP PRO
+----------------------------------------------------- */
+.calendar-overlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(0,0,0,0.75);
+  backdrop-filter: blur(4px);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 9999;
+}
+
+.calendar-popup {
+  background: #141726;
+  width: 92%;
+  max-width: 340px;
+  padding: 20px;
+  border-radius: 14px;
+  border: 1px solid rgba(255,255,255,0.1);
+  animation: fadeIn 0.25s ease;
+}
+
+.calendar-title {
+  text-align: center;
+  font-weight: 700;
+  margin-bottom: 12px;
+}
+
+/* Jours semaine */
+.calendar-weekday {
+  text-align: center;
+  opacity: 0.6;
+  font-size: 0.9rem;
+}
+
+/* GRID stable 7 colonnes */
+.calendar-grid {
+  display: grid;
+  grid-template-columns: repeat(7, 1fr);
+  gap: 6px;
+  margin-bottom: 15px;
+}
+
+.calendar-day,
+.selected-day,
+.day-disabled {
+  width: 100%;
+  aspect-ratio: 1;
+  background: rgba(255,255,255,0.06);
+  border: 1px solid rgba(255,255,255,0.1);
+  border-radius: 6px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  cursor: pointer;
+  font-weight: 600;
+  transition: 0.2s;
+}
+
+.calendar-day:hover {
+  background: rgba(139,92,246,0.25);
+}
+
+.selected-day {
+  background: linear-gradient(135deg, #6366F1, #8B5CF6);
+  color: white;
+}
+
+.day-disabled {
+  opacity: 0.25;
+  cursor: not-allowed;
+}
+
+/* Close button */
+.calendar-popup .btn-danger {
+  padding: 10px 0 !important;
+  width: 100%;
+}
+
+
+/* ----------------------------------------
+   SELECT PAIEMENT — PREMIUM GLASS STYLE
+---------------------------------------- */
+
+.payment-select {
+  width: 100%;
+  padding: 12px 14px !important;
+  margin-top: 8px;
+  border-radius: 12px !important;
+
+  background: rgba(255, 255, 255, 0.06) !important;
+  border: 1px solid rgba(255, 255, 255, 0.15) !important;
+
+  color: #e2e8f0 !important;
+  font-size: 1rem;
+  font-weight: 600;
+
+  backdrop-filter: blur(8px);
+  cursor: pointer;
+
+  transition: 0.25s ease;
+}
+
+.payment-select:hover {
+  background: rgba(255, 255, 255, 0.12) !important;
+  border-color: rgba(139, 92, 246, 0.4) !important;
+}
+
+.payment-select:focus {
+  outline: none;
+  border-color: #8b5cf6 !important;
+  box-shadow: 0 0 12px rgba(139,92,246,0.4);
+}
+
+.payment-select option {
+  background: #0A0F1F;
+  color: white;
+  font-size: 1rem;
+  padding: 10px;
+}

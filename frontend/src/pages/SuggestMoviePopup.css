@@ -1,0 +1,113 @@
+/* Overlay */
+.popup-overlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(0,0,0,0.75);
+  backdrop-filter: blur(4px);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 9999;
+}
+
+/* Container */
+.popup-container {
+  background: #141726;
+  padding: 28px;
+  width: 90%;
+  max-width: 480px;
+  border-radius: 14px;
+  border: 1px solid rgba(255,255,255,0.1);
+  position: relative;
+  animation: fadeIn 0.25s ease;
+}
+
+/* Close */
+.popup-close {
+  position: absolute;
+  right: 15px;
+  top: 12px;
+  background: none;
+  border: none;
+  color: #ccc;
+  font-size: 1.3rem;
+  cursor: pointer;
+}
+
+/* Titles */
+.popup-title {
+  font-size: 1.5rem;
+  margin-bottom: 4px;
+}
+
+.popup-subtitle {
+  opacity: 0.7;
+  margin-bottom: 20px;
+}
+
+/* Inputs */
+.popup-input,
+.popup-textarea {
+  width: 100%;
+  background: rgba(255,255,255,0.06);
+  border: 1px solid rgba(255,255,255,0.15);
+  padding: 12px;
+  border-radius: 8px;
+  color: white;
+  margin-top: 6px;
+  margin-bottom: 15px;
+}
+
+.popup-textarea {
+  height: 100px;
+  resize: none;
+}
+
+/* Counter */
+.popup-count {
+  text-align: right;
+  opacity: 0.5;
+  margin-top: -12px;
+  margin-bottom: 12px;
+  font-size: 0.85rem;
+}
+
+/* Info box */
+.popup-info {
+  background: #1e40af;
+  color: white;
+  padding: 12px;
+  border-radius: 10px;
+  margin-bottom: 20px;
+  font-size: 0.9rem;
+}
+
+/* Buttons */
+.popup-buttons {
+  display: flex;
+  gap: 10px;
+  margin-top: 10px;
+}
+
+.popup-cancel {
+  flex: 1;
+  padding: 12px 0;
+  border-radius: 8px;
+  background: rgba(255,255,255,0.15);
+  color: white;
+  border: none;
+}
+
+.popup-submit {
+  flex: 1;
+  padding: 12px 0;
+  border-radius: 8px;
+  background: #fbbf24;
+  color: #111;
+  font-weight: 600;
+  border: none;
+}
+
+.popup-submit:hover {
+  filter: brightness(1.1);
+}

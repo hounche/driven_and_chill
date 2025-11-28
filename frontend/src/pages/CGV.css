@@ -1,0 +1,74 @@
+/* CONTAINER */
+.cgv-container {
+  max-width: 900px;
+  margin: 40px auto;
+  padding: 20px;
+  color: #e2e8f0;
+}
+
+/* BOUTON RETOUR */
+.btn-return-cgv {
+  padding: 10px 16px;
+  background: rgba(255,255,255,0.08);
+  border-radius: 10px;
+  border: 1px solid rgba(255,255,255,0.15);
+  color: #cbd5e1;
+  margin-bottom: 25px;
+  cursor: pointer;
+  transition: 0.25s;
+}
+.btn-return-cgv:hover {
+  background: rgba(255,255,255,0.15);
+}
+
+/* TITRES */
+.cgv-title {
+  font-family: "Crimson Text", serif;
+  font-size: 2.6rem;
+  margin-bottom: 6px;
+  color: white;
+  text-align: left;
+}
+
+.cgv-subtitle {
+  font-size: 1.05rem;
+  opacity: 0.65;
+  margin-bottom: 25px;
+}
+
+/* CARD ARTICLES */
+.cgv-card {
+  background: rgba(255,255,255,0.05);
+  border: 1px solid rgba(255,255,255,0.1);
+  padding: 20px 25px;
+  border-radius: 12px;
+  margin-bottom: 28px;
+  backdrop-filter: blur(8px);
+  box-shadow: 0 8px 25px rgba(0,0,0,0.25);
+}
+
+.cgv-card h2 {
+  font-size: 1.3rem;
+  margin-bottom: 10px;
+  font-weight: 700;
+}
+
+.cgv-card p,
+.cgv-card ul li {
+  font-size: 1rem;
+  line-height: 1.55;
+  opacity: 0.9;
+}
+
+.cgv-card ul {
+  margin-left: 18px;
+  margin-top: 10px;
+}
+
+/* FOOTER DATE */
+.cgv-footer {
+  text-align: center;
+  opacity: 0.55;
+  font-size: 0.9rem;
+  margin-top: 30px;
+}

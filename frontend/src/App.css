@@ -1,0 +1,579 @@
+/* -----------------------------------------------------
+   FONTS
+----------------------------------------------------- */
+@import url('https://fonts.googleapis.com/css2?family=Crimson+Text:wght@400;600;700&family=Montserrat:wght@300;400;500;600;700;800;900&display=swap');
+
+/* -----------------------------------------------------
+   RESET
+----------------------------------------------------- */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background: #0A0F1F;
+  color: #F8FAFC;
+  font-family: 'Montserrat', sans-serif;
+  overflow-x: hidden;
+}
+
+/* -----------------------------------------------------
+   GLOBAL EFFECTS
+----------------------------------------------------- */
+
+.glow {
+  text-shadow: 0 0 15px rgba(99, 102, 241, 0.6),
+               0 0 30px rgba(139, 92, 246, 0.4);
+}
+
+.hover-lift {
+  transition: 0.35s ease;
+}
+.hover-lift:hover {
+  transform: translateY(-6px) scale(1.02);
+  filter: brightness(1.1);
+}
+
+.fade-in {
+  opacity: 0;
+  animation: fadeIn 1.2s ease forwards;
+}
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(25px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+
+.float {
+  animation: floating 5s ease-in-out infinite;
+}
+@keyframes floating {
+  0%,100% { transform: translateY(0); }
+  50%     { transform: translateY(-14px); }
+}
+
+.pulse {
+  animation: pulseAnim 2.8s ease-in-out infinite;
+}
+@keyframes pulseAnim {
+  0%   { filter: drop-shadow(0 0 10px rgba(139,92,246,0.4)); }
+  50%  { filter: drop-shadow(0 0 25px rgba(139,92,246,0.7)); }
+  100% { filter: drop-shadow(0 0 10px rgba(139,92,246,0.4)); }
+}
+
+/* -----------------------------------------------------
+   HERO SECTION — PARALLAX + OVERLAY
+----------------------------------------------------- */
+
+.hero-bg {
+  position: relative;
+  background-size: cover;
+  background-position: center;
+  background-attachment: fixed;
+  height: 85vh;
+  width: 100%;
+}
+
+.hero-bg::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    180deg,
+    rgba(0,0,0,0.85) 0%,
+    rgba(0,0,0,0.55) 50%,
+    rgba(10,15,31,1) 100%
+  );
+  backdrop-filter: blur(4px);
+}
+
+.hero-content {
+  position: relative;
+  z-index: 2;
+  text-align: center;
+  padding-top: 22vh;
+}
+
+/* -----------------------------------------------------
+   TITLES
+----------------------------------------------------- */
+
+.title-xl {
+  font-family: "Crimson Text", serif;
+  font-size: 4.3rem;
+  font-weight: 700;
+  letter-spacing: 1px;
+  color: #ffffff;
+}
+
+.subtitle {
+  font-size: 1.4rem;
+  opacity: 0.85;
+  margin-top: 12px;
+}
+
+/* -----------------------------------------------------
+   GLASS CARDS
+----------------------------------------------------- */
+
+.card {
+  background: rgba(255, 255, 255, 0.05);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  backdrop-filter: blur(12px);
+  padding: 22px;
+  border-radius: 14px;
+  box-shadow: 0 8px 30px rgba(0,0,0,0.35);
+  transition: 0.35s ease;
+}
+
+.card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 12px 40px rgba(99, 102, 241, 0.2);
+  border-color: rgba(139, 92, 246, 0.6);
+}
+
+/* -----------------------------------------------------
+   BUTTONS
+----------------------------------------------------- */
+
+.btn-primary {
+  padding: 14px 32px;
+  border-radius: 999px;
+  font-weight: 600;
+  font-size: 1.1rem;
+  background: linear-gradient(135deg, #6366F1, #8B5CF6);
+  color: white;
+  border: none;
+  transition: 0.3s ease;
+}
+
+.btn-primary:hover {
+  transform: scale(1.06);
+  box-shadow: 0 0 25px rgba(139,92,246,0.5);
+}
+
+.btn-danger {
+  padding: 18px 40px;
+  border-radius: 999px;
+  font-weight: 800;
+  font-size: 1.4rem;
+  background: linear-gradient(120deg, #EF4444, #DC2626);
+  color: white;
+  transition: 0.3s ease;
+}
+
+.btn-danger:hover {
+  transform: scale(1.08);
+  box-shadow: 0 0 25px rgba(239,68,68,0.5);
+}
+
+/* -----------------------------------------------------
+   PROGRAMMATION CARDS
+----------------------------------------------------- */
+
+.schedule-orange {
+  background: linear-gradient(135deg, #7c2d12, #b45309);
+  border-radius: 14px;
+  padding: 18px;
+  color: #fff7ed;
+  box-shadow: inset 0 0 20px rgba(234,88,12,0.5);
+  transition: 0.3s;
+}
+.schedule-orange:hover {
+  transform: translateY(-6px);
+  filter: brightness(1.05);
+}
+
+.schedule-purple {
+  background: linear-gradient(135deg, #4c1d95, #7c3aed);
+  border-radius: 14px;
+  padding: 18px;
+  color: #f3e8ff;
+  box-shadow: inset 0 0 20px rgba(139,92,246,0.5);
+  transition: 0.3s;
+}
+.schedule-purple:hover {
+  transform: translateY(-6px);
+  filter: brightness(1.05);
+}
+
+/* -----------------------------------------------------
+   SECTION : Aucun film programmé
+----------------------------------------------------- */
+
+.no-schedule {
+  padding: 80px 20px;
+  text-align: center;
+}
+
+.no-movie {
+  margin-bottom: 60px;
+  opacity: 0.85;
+}
+
+.no-movie-icon {
+  font-size: 3.5rem;
+  opacity: 0.8;
+  margin-bottom: 14px;
+}
+
+.no-movie h3 {
+  font-size: 1.6rem;
+  font-weight: 700;
+}
+
+.no-movie p {
+  font-size: 1rem;
+  opacity: 0.7;
+  margin-top: 6px;
+}
+
+.drivein-title {
+  font-family: "Crimson Text", serif;
+  font-size: 2.7rem;
+  margin-bottom: 40px;
+}
+
+.drivein-features {
+  display: grid;
+  gap: 30px;
+  max-width: 1100px;
+  margin: 0 auto;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+}
+
+.feature-card {
+  background: rgba(255,255,255,0.04);
+  border: 1px solid rgba(255,255,255,0.08);
+  border-radius: 14px;
+  padding: 28px 20px;
+  backdrop-filter: blur(10px);
+  box-shadow: 0 8px 20px rgba(0,0,0,0.35);
+  transition: 0.3s ease;
+}
+
+.feature-icon {
+  font-size: 2.3rem;
+  margin-bottom: 12px;
+  opacity: 0.85;
+}
+
+.feature-card h4 {
+  font-size: 1.3rem;
+  font-weight: 700;
+  margin-bottom: 8px;
+}
+
+.feature-card p {
+  opacity: 0.75;
+  font-size: 0.95rem;
+  line-height: 1.5;
+}
+
+/* -----------------------------------------------------
+   SECTION : Nos créneaux (identique à l’image)
+----------------------------------------------------- */
+
+.slots-section {
+  padding: 80px 20px;
+  text-align: center;
+  margin-top: 60px;
+}
+
+.slots-title {
+  font-size: 2.8rem !important;
+  margin-bottom: 40px;
+}
+
+.slots-grid {
+  display: grid;
+  gap: 30px;
+  max-width: 1100px;
+  margin: 0 auto 30px auto;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+}
+
+.slot-card {
+  padding: 35px 25px;
+  border-radius: 14px;
+  color: white;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.35);
+  text-align: center;
+  transition: 0.35s ease;
+}
+
+.slot-card:hover {
+  transform: translateY(-6px) scale(1.03);
+  filter: brightness(1.05);
+}
+
+.slot-icon {
+  font-size: 2.8rem;
+  margin-bottom: 18px;
+}
+
+.slot-card h3 {
+  font-size: 1.4rem;
+  font-weight: 700;
+  margin-bottom: 12px;
+}
+
+.slot-card p {
+  opacity: 0.85;
+  margin: 5px 0;
+}
+
+.slot-orange {
+  background: linear-gradient(135deg, #b45309, #ea580c);
+}
+
+.slot-purple {
+  background: linear-gradient(135deg, #6d28d9, #8b5cf6);
+}
+
+.slots-info {
+  margin-top: 10px;
+  opacity: 0.85;
+  font-size: 1.05rem;
+}
+
+.reservation-box {
+  margin: 40px auto 0 auto;
+  padding: 35px 30px;
+  border-radius: 12px;
+  background: rgba(30, 41, 59, 0.9);
+  border: 1px solid rgba(255,255,255,0.06);
+  max-width: 850px;
+  backdrop-filter: blur(8px);
+  box-shadow: 0 12px 40px rgba(0,0,0,0.3);
+}
+
+.reservation-title {
+  font-size: 1.4rem;
+  font-weight: 800;
+  margin-bottom: 18px;
+}
+
+.reservation-main {
+  font-size: 1.1rem;
+  font-weight: 600;
+  margin-bottom: 10px;
+}
+
+.reservation-main span {
+  color: #facc15;
+  font-weight: 800;
+}
+
+.reservation-sub {
+  font-size: 0.95rem;
+  opacity: 0.8;
+  margin-bottom: 18px;
+}
+
+.reservation-note {
+  font-size: 0.9rem;
+  opacity: 0.75;
+}
+
+/* -----------------------------------------------------
+   FOOTER
+----------------------------------------------------- */
+
+.footer {
+  padding: 40px 0;
+  text-align: center;
+  background: #0A0F1F;
+  color: #94A3B8;
+  border-top: 1px solid #1E293B;
+}
+
+
+/* -----------------------------------------------------
+   SECTION : INFORMATIONS (Adresse / Météo / Contact)
+----------------------------------------------------- */
+
+.info-section {
+  margin-top: 70px;
+  display: flex;
+  flex-direction: column;
+}
+
+.info-block {
+  text-align: center;
+  padding: 65px 25px;
+  background: #0F172A;
+}
+
+.alt-bg {
+  background: #111B2E;
+}
+
+.insta-bg {
+  background: linear-gradient(135deg, #6D28D9, #EC4899);
+  color: white;
+}
+
+.info-icon {
+  font-size: 3rem;
+  margin-bottom: 15px;
+  opacity: 0.9;
+}
+
+.insta-icon {
+  font-size: 3.5rem;
+  margin-bottom: 18px;
+}
+
+.info-title {
+  font-size: 1.7rem;
+  font-weight: 800;
+  margin-bottom: 12px;
+}
+
+.info-text {
+  opacity: 0.85;
+  max-width: 680px;
+  margin: 0 auto;
+  font-size: 1.05rem;
+  line-height: 1.6;
+}
+
+/* Bouton Instagram */
+.insta-button {
+  margin-top: 30px;
+  display: inline-block;
+  padding: 14px 34px;
+  font-size: 1.1rem;
+  font-weight: 700;
+  background: rgba(255,255,255,0.15);
+  color: white;
+  backdrop-filter: blur(6px);
+  border-radius: 999px;
+  transition: 0.3s ease;
+  text-decoration: none;
+}
+
+.insta-button:hover {
+  background: rgba(255,255,255,0.32);
+  transform: scale(1.05);
+  box-shadow: 0 0 20px rgba(255,255,255,0.3);
+}
+
+/* Texte sous le bouton */
+.insta-small {
+  margin-top: 15px;
+  opacity: 0.85;
+  font-size: 0.9rem;
+}
+
+/* -----------------------------------------------------
+   SECTION : PRÊT POUR L’AVENTURE
+----------------------------------------------------- */
+.adventure-section {
+  text-align: center;
+  padding: 90px 20px;
+  background: #0F172A;
+}
+
+.adventure-title {
+  font-family: "Crimson Text", serif;
+  font-size: 2.7rem;
+  margin-bottom: 20px;
+  color: white;
+}
+
+.adventure-sub {
+  font-size: 1.15rem;
+  opacity: 0.85;
+  max-width: 700px;
+  margin: 0 auto 40px auto;
+}
+
+.adventure-btn {
+  background: linear-gradient(135deg, #EF4444, #DC2626);
+  color: white;
+  padding: 18px 45px;
+  font-size: 1.3rem;
+  border-radius: 999px;
+  font-weight: 800;
+  border: none;
+  cursor: pointer;
+  transition: 0.35s ease;
+}
+
+.adventure-btn:hover {
+  transform: scale(1.07);
+  box-shadow: 0 0 25px rgba(239, 68, 68, 0.45);
+}
+
+/* -----------------------------------------------------
+   FOOTER PREMIUM AVANCÉ
+----------------------------------------------------- */
+.footer-advanced {
+  margin-top: 80px;
+  padding: 70px 25px 40px;
+  background: #0A0F1F;
+  border-top: 1px solid #1E293B;
+  color: #CBD5E1;
+}
+
+.footer-grid {
+  max-width: 1200px;
+  margin: 0 auto;
+  display: grid;
+  gap: 40px;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+}
+
+.footer-logo {
+  width: 70px;
+  margin-bottom: 15px;
+}
+
+.footer-name {
+  font-size: 1.4rem;
+  font-weight: 800;
+  margin-bottom: 8px;
+  color: white;
+}
+
+.footer-desc {
+  opacity: 0.75;
+  font-size: 0.95rem;
+}
+
+.footer-col p {
+  margin: 6px 0;
+}
+
+.footer-heading {
+  font-size: 1.2rem;
+  font-weight: 800;
+  margin-bottom: 12px;
+  color: white;
+}
+
+/* liens */
+.footer-col a {
+  color: #60A5FA;
+  text-decoration: none;
+  transition: 0.25s ease;
+}
+
+.footer-col a:hover {
+  color: white;
+  text-decoration: underline;
+}
+
+.footer-bottom {
+  margin-top: 40px;
+  text-align: center;
+  font-size: 0.9rem;
+  opacity: 0.6;
+}

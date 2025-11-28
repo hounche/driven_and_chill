@@ -1,0 +1,150 @@
+/* -----------------------------------------
+   PAGE FILMS POPULAIRES — DESIGN PREMIUM
+------------------------------------------ */
+
+.movies-page {
+  padding: 40px 20px;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+/* TITRE */
+.movies-title {
+  font-family: "Crimson Text", serif;
+  font-size: 2.8rem;
+  font-weight: 700;
+  text-align: center;
+  margin-bottom: 10px;
+}
+
+.movies-sub {
+  text-align: center;
+  opacity: 0.75;
+  margin-bottom: 25px;
+}
+
+/* FILTRES */
+.movies-filters {
+  display: grid;
+  gap: 15px;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  margin-top: 25px;
+}
+
+.movies-filters label {
+  font-size: 0.9rem;
+  opacity: 0.85;
+}
+
+.movies-select,
+.movies-input {
+  width: 100%;
+  padding: 12px;
+  margin-top: 6px;
+  border-radius: 10px;
+  background: rgba(255,255,255,0.05);
+  border: 1px solid rgba(255,255,255,0.08);
+  color: white;
+}
+
+.movies-select option {
+  background: #0b0e1a;
+  color: white;
+  padding: 10px;
+}
+
+/* GRID FILMS */
+.movies-grid {
+  margin-top: 35px;
+  display: grid;
+  gap: 25px;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+}
+
+.movie-card {
+  padding: 12px;
+  border-radius: 14px;
+  background: rgba(255,255,255,0.05);
+  border: 1px solid rgba(255,255,255,0.08);
+  backdrop-filter: blur(8px);
+  transition: .3s ease;
+}
+
+.movie-card:hover {
+  transform: translateY(-6px);
+  border-color: rgba(139,92,246,0.5);
+}
+
+.movie-poster {
+  width: 100%;
+  border-radius: 12px;
+  aspect-ratio: 2/3;
+  object-fit: cover;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.4);
+}
+
+.movie-title {
+  font-size: 1.1rem;
+  font-weight: 600;
+  margin-top: 12px;
+}
+
+.movie-meta {
+  opacity: 0.75;
+  margin-top: 4px;
+}
+
+.movie-desc {
+  opacity: 0.6;
+  margin-top: 10px;
+  font-size: 0.9rem;
+  line-height: 1.4;
+}
+
+/* LOADING */
+.movies-loading {
+  text-align: center;
+  padding: 60px;
+  opacity: 0.75;
+  font-size: 1.1rem;
+}
+
+/* ERROR */
+.movies-error {
+  text-align: center;
+  padding: 60px;
+  color: #fca5a5;
+  font-size: 1.1rem;
+}
+
+
+/* ---- BLOC INFORMATIONS ---- */
+.movies-info-card {
+  background: #1c2333;
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  padding: 25px;
+  border-radius: 14px;
+  max-width: 900px;
+  margin: 40px auto;
+  text-align: center;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.2);
+}
+
+.movies-info-title {
+  font-size: 1.5rem;
+  margin-bottom: 8px;
+  color: #ffffff;
+  font-weight: 600;
+}
+
+.movies-info-text {
+  opacity: 0.85;
+  line-height: 1.5;
+  font-size: 1.05rem;
+}
+
+.movies-info-update {
+  margin-top: 12px;
+  font-size: 0.9rem;
+  opacity: 0.6;
+}
